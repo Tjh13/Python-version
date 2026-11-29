@@ -3,6 +3,7 @@ import copy
 from functools import lru_cache
 import math
 import operator
+import os
 from xml.etree.ElementTree import Element, SubElement, tostring
 
 import numpy as np
