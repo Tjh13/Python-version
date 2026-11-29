@@ -89,6 +89,8 @@ class PhysicsWorld:
 
     def __init__(self, source_scene, gravity=-9.81, floor=True):
         # Keep editing/importing available without loading the solver library.
+
+        os.environ.setdefault("MUJOCO_GL", "disable")
         import mujoco
         self._mj = mujoco
         self.model = self.data = None
